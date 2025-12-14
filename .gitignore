@@ -1,0 +1,12 @@
+# Node
+node_modules/
+
+# Next.js build output
+.next/
+
+# Local env files
+.env
+.env.local
+
+# OS
+.DS_Store
